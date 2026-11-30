@@ -24,7 +24,7 @@ public:
         }
         if(cust==n){
             cust=0;
-            subtotal=(100-dis)*(subtotal/100.00);
+            subtotal=(100-dis)*(subtotal/100);
             
         }
         return subtotal;
