@@ -1,8 +1,8 @@
 class Solution {
 public:
     long long maxProduct(vector<int>& nums) {
-        long long maxi=0;
-        long long maxii=0;
+        int maxi=0;
+        int maxii=0;
 
         for(int x :nums ){
             if(abs(x)>=maxii){
@@ -18,7 +18,7 @@ public:
             }
         }
 
-        return (maxi*maxii)*1e5;
+        return 1LL * maxi * maxii * 100000;
 
     }
 };
